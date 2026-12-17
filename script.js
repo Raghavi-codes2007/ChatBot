@@ -56,13 +56,13 @@ async function sendMessage() {
         });
 
         const result = await generator(
-            conversation,
-            {
-                max_new_tokens: 120,
-                temperature: 0.7,
-                do_sample: true
-            }
-        );
+    conversation,
+    {
+        max_new_tokens: 150,
+        do_sample: false,
+        repetition_penalty: 1.15
+    }
+);
 
         const generated = result[0].generated_text;
 
